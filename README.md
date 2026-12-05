@@ -123,9 +123,6 @@ Passionate about Node.js, FastAPI, microservices, and secure authentication.
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=avajit&layout=compact&theme=transparent&hide_border=true&title_color=2F80ED&text_color=8b949e" alt="Top Languages" />
 </div>
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/2F80ED/avajit" alt="Contribution Chart" width="100%" />
-</div>
 
 <br/>
 
