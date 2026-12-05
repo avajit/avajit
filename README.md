@@ -88,19 +88,7 @@ Passionate about Node.js, FastAPI, microservices, and secure authentication.
 
 <table>
 <tr>
-<td width="100%">
 
-**Backend Developer Intern — Dignifiedme Technologies** *(Completed)*
-*Feb 2026 – Aug 2026*
-
-- Engineered scalable backend APIs and microservices for **Accelix.ai**, a hardware validation SaaS platform, using **Node.js**, **Express**, **Python**, and **FastAPI**
-- Architected secure authorization flows with **JWT**, **Multi-Factor Authentication (MFA)**, **Google SSO**, and **RBAC**
-- Optimized complex data schemas in **PostgreSQL** with **Prisma/SQLAlchemy** and integrated **Redis caching** to drastically reduce latency
-
-</td>
-</tr>
-<tr>
-<td width="100%">
 
 **IEEE Published Researcher — ICCCA 2025**
 
