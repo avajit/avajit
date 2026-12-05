@@ -47,7 +47,7 @@ Passionate about Node.js, FastAPI, microservices, and secure authentication.
 
 ## 🚀 About Me
 
-- 🔭 Actively seeking full-time **Backend / MERN Stack** engineering opportunities
+- 🔭 Actively seeking full-time **Fullstack / Backend / MERN Stack** engineering opportunities
 - 🧪 Currently exploring AWS infrastructure, vector databases, and LLM/RAG pipelines
 - 🧠 IEEE Published Researcher — real-time facial recognition systems using Computer Vision
 - 🌱 Deepening expertise in **microservices architecture** and **distributed systems**
@@ -83,8 +83,6 @@ Passionate about Node.js, FastAPI, microservices, and secure authentication.
 </p>
 
 <br/>
-
-## 🏆 Experience
 
 <table>
 <tr>
